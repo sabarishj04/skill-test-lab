@@ -12,8 +12,8 @@ Skill Test Lab is a client-side task management application designed with clean 
 - **Priority System:** Assign `High`, `Medium` (default), or `Low` priority to tasks with color-and-text badges.
 - **Filtering & Sorting:** Filter by `All`, `Active`, or `Completed` (with live counts) and sort by `Newest first`, `Oldest first`, `Priority: High → Low`, or `Priority: Low → High`.
 - **Dashboard Summary:** Compact statistics bar showing `Total`, `Active`, `Completed`, and `Progress %`, plus live status feedback announcements.
-- **Persistence:** Saves tasks automatically to browser `localStorage` with safe fallback handling for unavailable or corrupted storage.
-- **Accessibility & Responsive Design:** Semantic HTML, explicit `<label>` and `aria-label` attributes, visible `:focus-visible` outlines, and a mobile-friendly layout.
+- **Persistence:** Automatically saves tasks in browser `localStorage` and includes error handling for corrupted or unavailable storage.
+- **Accessibility & Responsive Design:** Uses semantic HTML, labeled form controls, ARIA attributes where appropriate, visible keyboard focus indicators, and a responsive mobile-friendly layout.
 
 ## Screenshots
 
@@ -87,8 +87,10 @@ npm run test:e2e
 
 ## Testing Results
 
-- **Playwright E2E:** `31 passed, 0 failed` (Chromium)
-- **Production Build:** Passed (`vite build`)
+- **Playwright E2E:** 31 passed, 0 failed (Chromium).
+- **Production Build:** Passed (`npm run build`).
+- **Mobile Testing:** Verified at 375px and 393px viewport widths.
+- **Git Status:** Clean working tree; local `main` synchronized with `origin/main`.
 
 ## Current Limitations
 
